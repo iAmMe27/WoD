@@ -2524,3 +2524,27 @@ Hotfix for the missing keyboard prompts
 1. Fixed up the Halloween profile now that GRIM and GRIM ENB are no longer available - replaced with Outlive ENB and more content mods 🎃
 2. Added a patch for MHK vs Super Mutant Redux (thank you rilieAP for this)
 3. Found a better ghoul skin texture (also thank you rilieAP for finding it)
+
+## 2.1.1
+1. Fixed a few file errors with a couple of minor patches (ESPs were empty somehow?)
+2. Downgraded Workshop Framework to v2.4.12 to fix settlement building not working/being very slow 
+
+## 2.2
+1. Removed Give Me Spoop
+2. Added MO2 Improved
+3. Added Body Decal Crash Fix
+4. Added OBody
+   1. Also disabled LooksMenu's Bodygen and swapped to OBody distribution instead
+5. Added some more Fusion Girl presets to go along with OBody
+6. Updated Upscaling Custom v1.72 > v1.8.1
+7. Updated Cell Offset Generator v1.1 > v2.0
+8. Updated Commonwealth Captives - More NPCs
+9. Updated Hot Pockets v0.0.7 > v0.0.8
+10. Updated Animated Tentacles The Walking Dongs v1.592 > v1.6
+11. Updated Dynamic Grass 2.0.2 > 2.1.1
+12. Updated Commonwealth Ballistics 3.0.0 > 3.0.1
+13. Updated Full Body First Person 1.2.5 > 1.2.6
+14. Updated Commonwealth Intimidation 1.2.2 > 1.3.0
+15. Updated Dynamic Dismember System 1.4.0 > 1.5.0
+16. Regenerated Complex Sorter ESPs so fix instance naming of weapons & armor
+17. Removed Sub-Separators
