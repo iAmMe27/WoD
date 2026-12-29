@@ -2548,3 +2548,14 @@ Hotfix for the missing keyboard prompts
 15. Updated Dynamic Dismember System 1.4.0 > 1.5.0
 16. Regenerated Complex Sorter ESPs so fix instance naming of weapons & armor
 17. Removed Sub-Separators
+
+## 2.2.1
+1. Fixed a CTD issue with the Kriss Vector
+2. Adjusted Sprint Reload & Steady Hand MCM settings to fix an collision with See Through Scopes
+3. Added Dear Modding UI v0.2.5
+   1. This is mostly for Addictol stuff :^)
+4. Added TSG - Fusion Girl BodySlide Presets
+5. Added Quit Rattling - Immersion Sound Effects
+6. Updated Addictol to v1.9
+7. Updated Gape to v1.1
+8. Removed Faster Decompression
